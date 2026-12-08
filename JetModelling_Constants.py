@@ -48,4 +48,4 @@ max_vertices = 2000             # maximum number of vertices in a region polygon
 flux_factor = 1                 # Factor to multiply flux by for plotting
 
 # Spectral Index Calculation
-spindex_sections_in_length = 3  # Number of sections in each jet length for spectral index calculation
+spindex_sections_in_length = 2  # Number of sections in each jet length for spectral index calculation

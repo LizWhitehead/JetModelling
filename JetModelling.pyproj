@@ -27,6 +27,7 @@
     <Compile Include="JetModelling_SourceSetup.py" />
     <Compile Include="JetParameters\JetParameterFiles.py" />
     <Compile Include="JetParameters\JetParameters.py" />
+    <Compile Include="JetParameters\JetParameterSpectralIndexToolkit.py" />
     <Compile Include="JetParameters\JetParameterToolkit.py" />
     <Compile Include="JetParameters\JPConstants.py" />
     <Compile Include="JetParameters\JPSetup.py" />
@@ -50,6 +51,7 @@
     <Compile Include="JetRidgeline_Skeletonize\RLSSetup.py" />
     <Compile Include="JetSections\JetSectionFiles.py" />
     <Compile Include="JetSections\JetSections.py" />
+    <Compile Include="JetSections\JetSectionSpectralIndexToolkit.py" />
     <Compile Include="JetSections\JetSectionToolkit.py" />
     <Compile Include="JetSections\JSSetup.py" />
   </ItemGroup>

@@ -7,7 +7,8 @@ Created by LizWhitehead - 30/04/2025
 """
 
 import JetSections.JSSetup as JSS
-from JetSections.JetSectionToolkit import GetEdgepointsAndSections, CommonJetSectionsAcrossMultipleMaps
+from JetSections.JetSectionToolkit import GetEdgepointsAndSections
+from JetSections.JetSectionSpectralIndexToolkit import CommonJetSectionsAcrossMultipleMaps
 import time
 
 def CreateJetSections(flux_array, ridge1, phi_val1, Rlen1, ridge2, phi_val2, Rlen2):
@@ -80,13 +81,13 @@ def CommonJetSections():
     -----------
     start_time - start time for spectral index processing
 
-    common_section_params1 - 3D array, shape(m,n,11)
+    common_section_params1 - 3D array, shape(m,n,12)
                              Array with section points (x,y * 4), distance from source,
                              flux and area for one side of the jet.
                              n: number of sections
                              m: number of maps
 
-    common_section_params2 - 3D array, shape(m,n,11)
+    common_section_params2 - 3D array, shape(m,n,12)
                              Array with section points (x,y * 4), distance from source
                              flux and area for other side of the jet.
                              n: number of sections

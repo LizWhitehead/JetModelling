@@ -8,7 +8,8 @@ Created by LizWhitehead - 08/04/2025
 
 import time
 import JetParameters.JPSetup as JPS
-from JetParameters.JetParameterToolkit import GetJetParameters, GetSpectralIndexParameters
+from JetParameters.JetParameterToolkit import GetJetParameters
+from JetParameters.JetParameterSpectralIndexToolkit import GetSpectralIndexParameters
 
 def ComputeJetParameters(section_parameters1, section_parameters2):
 
@@ -50,13 +51,13 @@ def ComputeSpectralIndex(start_time, common_section_params1, common_section_para
     -----------
     start_time - start time for spectral index processing
 
-    common_section_params1 - 3D array, shape(m,n,11)
+    common_section_params1 - 3D array, shape(m,n,12)
                              Array with section points (x,y * 4), distance from source,
                              flux and area for one side of the jet.
                              n: number of sections
                              m: number of maps
 
-    common_section_params2 - 3D array, shape(m,n,11)
+    common_section_params2 - 3D array, shape(m,n,12)
                              Array with section points (x,y * 4), distance from source
                              flux and area for other side of the jet.
                              n: number of sections
